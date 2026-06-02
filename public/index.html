@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>FlowZint AI Agent</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&family=Inter:wght@300;400;500&display=swap" rel="stylesheet"/>
+</head>
+<body>
+<div class="app">
+
+  <header>
+    <div class="header-left">
+      <div class="logo">⚡ FlowZint AI Agent</div>
+      <div class="tagline">Powered by Groq AI</div>
+    </div>
+    <div class="header-actions">
+      <button id="themeToggle" title="Toggle Theme">🌙</button>
+      <button id="voiceBtn" title="Voice Input">🎤</button>
+      <button id="exportBtn" title="Export Chat">💾</button>
+      <button id="clearBtn" title="Clear Chat">🗑️</button>
+    </div>
+  </header>
+
+  <div class="mode-selector">
+    <button class="mode-btn active" data-mode="sales">🛒 Sales Bot</button>
+    <button class="mode-btn" data-mode="support">🛠️ Support Bot</button>
+    <button class="mode-btn" data-mode="customercare">💬 Customer Care</button>
+    <button class="mode-btn" data-mode="innovation">🚀 Open Innovation</button>
+  </div>
+
+  <!-- Lead Capture Form (Sales mode only) -->
+  <div class="lead-form" id="leadForm">
+    <input type="text" id="leadName" placeholder="Your Name" />
+    <input type="email" id="leadEmail" placeholder="Your Email" />
+    <button id="leadSubmit">Start Chat ➤</button>
+  </div>
+
+  <div class="chat-window" id="chatWindow" style="display:none">
+    <div class="message bot">
+      👋 Hello! I am your <strong>FlowZint AI Agent</strong>. How can I help you today?
+      <span class="timestamp">Just now</span>
+    </div>
+  </div>
+
+  <div class="input-area" id="inputArea" style="display:none">
+    <div class="input-wrapper">
+      <input type="text" id="userInput" placeholder="Type your message..." maxlength="500"/>
+      <span id="charCount">0/500</span>
+    </div>
+    <button id="sendBtn">Send ➤</button>
+  </div>
+
+</div>
+<script src="script.js"></script>
+</body>
+</html>
